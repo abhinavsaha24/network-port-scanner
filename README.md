@@ -1,5 +1,7 @@
 # Network Port Scanner
 
+Introductory Python sockets and threading coursework, kept as a learning project. Use only against systems you own or have explicit permission to test.
+
 A **multithreaded Python port scanner** that detects open ports and identifies common network services on a target host.
 This tool demonstrates core **network security concepts**, including socket programming, concurrent scanning, and service identification.
 
